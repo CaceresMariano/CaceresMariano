@@ -1,7 +1,6 @@
 
 🌐 **GitHub Projects:**  
-Aquí comparto proyectos reales de SysAdmin, Linux, Networking y Ciberseguridad orientados a infraestructura y automatización.
-
+Estoy realizando cambios en mi perfil, pronto estará actualizado.
 ---
 
 > "No se trata de tocar producción sin miedo.  
